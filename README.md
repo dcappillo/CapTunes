@@ -23,6 +23,10 @@ Both modes use the same player. Your listening history stays on the phone in bot
 - For server mode: a Navidrome or other Subsonic-compatible server that your phone can reach. For access away from home, [Tailscale](https://tailscale.com) works well.
 - To build the app: Android Studio (current stable) with JDK 21.
 
+## Quick start
+
+New to this? [Get started with Cap Tunes](docs/getting-started.md) walks through the whole setup, from Tailscale to your first song.
+
 ## Install
 
 There is no public download yet. Build the app from source.
